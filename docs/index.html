@@ -9,14 +9,10 @@
     body { margin: 0; font: 1.05rem/1.5 -apple-system, system-ui, sans-serif; background: #10191c; color: #f0f7f6; }
     main { max-width: 29rem; margin: 9vh auto; padding: 1.25rem; }
     h1 { font-size: 2rem; line-height: 1.15; }
-    p { color: #c3d6d3; }
     a { display: block; padding: .85rem 1rem; text-align: center; border-radius: .65rem; font-weight: 650; color: #102525; background: #91e6d3; text-decoration: none; }
     a.install { background: transparent; color: #f0f7f6; border: 1px solid #799a96; }
     a.qr { background: transparent; color: #91e6d3; text-decoration: underline; font-weight: 400; }
     a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
-    details { margin: 1.25rem 0; }
-    summary { cursor: pointer; }
-    input { box-sizing: border-box; width: 100%; margin-top: .35rem; padding: .65rem; font: inherit; }
     #check-settings { margin-top: 2.5rem; border-top: 1px solid #405453; }
     #check-settings ol { padding-left: 1.65rem; }
     #check-settings li { margin-bottom: 1.75rem; }
@@ -29,16 +25,6 @@
     <h1>Маршрутизация Shadowrocket</h1>
     <a class="install" href="shadowrocket://config/add/https://raw.githubusercontent.com/mmarti42/ShadowRocketSimpleConfig/main/baseline.conf">Добавить правила в Shadowrocket</a>
     <a class="qr" href="https://raw.githubusercontent.com/mmarti42/ShadowRocketSimpleConfig/main/ios/import-profile.png">Открыть QR-код для импорта правил</a>
-    <p>При первом использовании добавьте команду «Глобальная маршрутизация» под исходным именем, затем вернитесь на эту страницу.</p>
-    <a class="install" href="https://www.icloud.com/shortcuts/d3e29ca92aaf460498bbb6024fa1e8bc">Добавить команду</a>
-    <p>Если команда уже добавлена, запустите её, чтобы включить режим «Настройка».</p>
-    <details>
-      <summary>Команда не найдена?</summary>
-      <p>В «Командах» удерживайте плитку работающей команды и выберите «Переименовать». Скопируйте полное имя сюда, включая номер, если он есть. Можно также задать короткое имя, например SR-Config, в обоих местах.</p>
-      <label for="shortcut-name">Имя команды на этом iPhone</label>
-      <input id="shortcut-name" autocapitalize="off" autocorrect="off" spellcheck="false">
-    </details>
-    <a id="run" href="shortcuts://run-shortcut?name=%D0%93%D0%BB%D0%BE%D0%B1%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F">Запустить</a>
     <section id="check-settings" aria-labelledby="check-title">
       <h2 id="check-title">Проверка настроек</h2>
       <ol>
@@ -48,39 +34,21 @@
                alt="На главном экране подчёркнута строка «Маршрутизация».">
         </li>
         <li>
-          Выберите <strong>«Настройка»</strong>. Справа от этого пункта должна стоять синяя галочка.
+          Проверьте, стоит ли синяя галочка справа от пункта <strong>«Настройка»</strong>.
+          Если галочки нет, нажмите на пункт <strong>«Настройка»</strong>.
           <img src="screenshots/routing-config.jpg" width="1142" height="1280" loading="lazy"
                alt="В списке режимов галочкой отмечен пункт «Настройка».">
         </li>
         <li>
           Вернитесь назад и откройте нижнюю вкладку <strong>«Настройка»</strong>.
-          В разделе «Локальные файлы» у <strong>baseline.conf</strong> должны стоять обе отметки:
+          Найдите <strong>baseline.conf</strong> в разделе «Локальные файлы». У него должны стоять
           <strong>жёлтая точка слева</strong> (профиль по умолчанию) и <strong>синяя галочка справа</strong> (активный профиль).
+          Если хотя бы одной отметки нет, нажмите на <strong>baseline.conf</strong> и выберите <strong>«Использовать конфигурацию»</strong>.
           <img src="screenshots/active-profile.jpg" width="633" height="1280" loading="lazy"
                alt="Рядом с baseline.conf видны обе отметки — жёлтая точка слева и синяя галочка справа.">
         </li>
       </ol>
     </section>
   </main>
-  <script>
-    const run = document.getElementById("run");
-    const nameField = document.getElementById("shortcut-name");
-    const defaultName = new URL(run.href).searchParams.get("name");
-    const key = "shadowrocket.globalRoutingShortcut";
-    nameField.value = defaultName;
-    try { nameField.value = localStorage.getItem(key) || defaultName; } catch {}
-
-    function updateLink() {
-      const name = nameField.value || defaultName;
-      run.href = "shortcuts://run-shortcut?name=" + encodeURIComponent(name);
-    }
-
-    updateLink();
-    nameField.addEventListener("input", updateLink);
-    run.addEventListener("click", () => {
-      updateLink();
-      try { localStorage.setItem(key, nameField.value || defaultName); } catch {}
-    });
-  </script>
 </body>
 </html>
