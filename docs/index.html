@@ -12,6 +12,7 @@
     p { color: #c3d6d3; }
     a { display: block; padding: .85rem 1rem; text-align: center; border-radius: .65rem; font-weight: 650; color: #102525; background: #91e6d3; text-decoration: none; }
     a.install { background: transparent; color: #f0f7f6; border: 1px solid #799a96; }
+    a.qr { background: transparent; color: #91e6d3; text-decoration: underline; font-weight: 400; }
     a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
     details { margin: 1.25rem 0; }
     summary { cursor: pointer; }
@@ -21,6 +22,8 @@
 <body>
   <main>
     <h1>Маршрутизация Shadowrocket</h1>
+    <a class="install" href="shadowrocket://config/add/https://raw.githubusercontent.com/mmarti42/ShadowRocketSimpleConfig/main/baseline.conf">Добавить правила в Shadowrocket</a>
+    <a class="qr" href="https://raw.githubusercontent.com/mmarti42/ShadowRocketSimpleConfig/main/ios/import-profile.png">Открыть QR-код для импорта правил</a>
     <p>При первом использовании добавьте команду «Глобальная маршрутизация» под исходным именем, затем вернитесь на эту страницу.</p>
     <a class="install" href="https://www.icloud.com/shortcuts/d3e29ca92aaf460498bbb6024fa1e8bc">Добавить команду</a>
     <p>Если команда уже добавлена, запустите её, чтобы включить режим «По настройке».</p>
