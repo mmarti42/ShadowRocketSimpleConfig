@@ -38,6 +38,12 @@
 
 ### Шаг 2: Добавление конфигурации
 
+#### Через QR-код
+
+Откройте QR-код на другом экране и наведите на него камеру iPhone. Коснитесь уведомления Shadowrocket и подтвердите импорт. На вкладке **Config** выберите `baseline.conf`, а на главном экране в **Global Routing** выберите **Config**.
+
+![Импортировать профиль в Shadowrocket](ios/import-profile.png)
+
 #### Через скрипт на iPhone
 
 1. Откройте [код скрипта](https://raw.githubusercontent.com/mmarti42/ShadowRocketSimpleConfig/main/ios/Shadowrocket%20Rules.js) на iPhone и скопируйте его. В приложении [Scriptable](https://scriptable.app/) нажмите «+», вставьте код и нажмите ▶.
