@@ -7,7 +7,6 @@ DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,returnyoutubedislikeapi.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
-DOMAIN-KEYWORD,youtube
 USER-AGENT,YouTube*
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.com

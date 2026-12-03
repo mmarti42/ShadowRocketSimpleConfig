@@ -1,6 +1,5 @@
 USER-AGENT,*Pocket Casts*
 USER-AGENT,com.shiftyjelly.pocketcasts*
-DOMAIN-KEYWORD,deezer
 DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,genius.com
 DOMAIN-SUFFIX,mixcloud.com
@@ -10,7 +9,12 @@ DOMAIN-SUFFIX,pocketcasts.com
 DOMAIN-SUFFIX,podbean.com
 USER-AGENT,SoundCloud*
 DOMAIN-SUFFIX,soundcloud.com
-DOMAIN-KEYWORD,spotify
 USER-AGENT,Spotify*
 DOMAIN-SUFFIX,spotify.com
+DOMAIN-SUFFIX,spotify.design
+DOMAIN-SUFFIX,spotify.link
+DOMAIN-SUFFIX,spotifycdn.com
+DOMAIN-SUFFIX,spotifycdn.net
+DOMAIN-SUFFIX,spotifycharts.com
+DOMAIN-SUFFIX,spotifycodes.com
 DOMAIN-SUFFIX,tidal.com

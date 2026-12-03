@@ -44,13 +44,8 @@
 3. Нажмите "+" в правом верхнем углу
 4. В поле "URL" введите:
 
-Для скачивания с GitHub:
    ```
-   https://raw.githubusercontent.com/tatarinovms/ShadowRocketSimpleConfig/main/baseline.conf
-   ```
-Для скачивания с GitVerse:
-   ```
-   https://gitverse.ru/api/repos/tatarinovms/ShadowRocketSimpleConfig/raw/branch/main/baseline.conf
+   https://raw.githubusercontent.com/mmarti42/ShadowRocketSimpleConfig/main/baseline.conf
    ```
 5. Нажмите "Download"
 

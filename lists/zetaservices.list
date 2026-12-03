@@ -30,13 +30,15 @@ DOMAIN-SUFFIX,atscaleconference.com
 DOMAIN-SUFFIX,buck.build
 DOMAIN-SUFFIX,buckbuild.com
 DOMAIN-SUFFIX,careersatfb.com
+DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,click-url.com
 DOMAIN-SUFFIX,componentkit.org
 DOMAIN-SUFFIX,crowdtangle.com
 DOMAIN-SUFFIX,draftjs.org
 DOMAIN-SUFFIX,expresswifi.com
 DOMAIN-SUFFIX,f8.com
-DOMAIN-KEYWORD,facebook
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,faciometrics.com
 DOMAIN-SUFFIX,fasttext.cc
 DOMAIN-SUFFIX,fb.careers
@@ -44,7 +46,7 @@ DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,fbaddins.com
 DOMAIN-SUFFIX,fbboostyourbusiness.com
-DOMAIN-KEYWORD,fbcdn
+DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,fbf8.com
 DOMAIN-SUFFIX,fbfeedback.com
 DOMAIN-SUFFIX,fbhome.com
@@ -86,7 +88,7 @@ DOMAIN-SUFFIX,igcdn.com
 DOMAIN-SUFFIX,igsonar.com
 DOMAIN-SUFFIX,igtv.com
 DOMAIN-SUFFIX,instagr.am
-DOMAIN-KEYWORD,instagram
+DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,intagram.com
 DOMAIN-SUFFIX,internet.org
 DOMAIN-SUFFIX,klik.me
@@ -103,7 +105,8 @@ DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,newsfeed.com
 DOMAIN-SUFFIX,nextstop.com
 DOMAIN-SUFFIX,ocul.us
-DOMAIN-KEYWORD,oculus
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculuscdn.com
 DOMAIN-SUFFIX,ogp.me
 DOMAIN-SUFFIX,opengraphprotocol.com
 DOMAIN-SUFFIX,opengraphprotocol.org
@@ -123,7 +126,8 @@ DOMAIN-SUFFIX,terragraph.com
 DOMAIN-SUFFIX,thefind.com
 DOMAIN-SUFFIX,threads.net
 DOMAIN-SUFFIX,wa.me
-DOMAIN-KEYWORD,whatsapp
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,workplace.com
 DOMAIN-SUFFIX,workplaceusecases.com
 DOMAIN-SUFFIX,yogalayout.com
