@@ -38,6 +38,12 @@
 
 ### Шаг 2: Добавление конфигурации
 
+#### Через скрипт на iPhone
+
+1. Откройте [код скрипта](https://raw.githubusercontent.com/mmarti42/ShadowRocketSimpleConfig/main/ios/Shadowrocket%20Rules.js) на iPhone и скопируйте его. В приложении [Scriptable](https://scriptable.app/) нажмите «+», вставьте код и нажмите ▶.
+2. Выберите «Импортировать профиль». В Shadowrocket подтвердите импорт. На вкладке Config у активного `baseline.conf` должна стоять галочка.
+3. На главном экране проверьте Global Routing. Если выбран другой режим, снова запустите скрипт и нажмите «Включить режим Config».
+
 #### Через URL
 1. Откройте приложение ShadowRocket
 2. Нажмите на вкладку Config
