@@ -9,7 +9,7 @@ Maintain ShadowRocket (iOS) routing rules. Goal: 100% valid syntax, no duplicate
 ## Config ↔ Lists binding (STRICT, easy to break)
 - Policy for each list is set **once** in `baseline.conf` via a `RULE-SET,<raw-url>,<POLICY>` line. The `.list` file itself carries no policy.
 - Imports use full raw URLs (`raw.githubusercontent.com/.../lists/X.list`), NOT local paths.
-- Confirm each active `RULE-SET` import points to an existing file and appears only once.
+- Confirm each active `RULE-SET` import appears only once and points to an existing file or the upstream Loyalsoldier RU CIDR list.
 - Keep current administrator domain overrides first, followed by direct domains and Russian and local IP rules. End with `FINAL,VPN-Pool`.
 
 ## Standalone legacy list policies
